@@ -1,0 +1,19 @@
+XMAS_MOUNTS = {
+    ['prop_streetlight_01'] = { 0.000, 0.069, 5.80, -90.0 },
+    ['prop_streetlight_01b'] = { -0.002, 0.000, 6.10, -90.0 },
+    ['prop_streetlight_02'] = { -0.000, 0.000, 5.40, false },
+    ['prop_streetlight_03'] = { -0.002, 0.000, 5.55, -90.0 },
+    ['prop_streetlight_03b'] = { -0.002, 0.000, 5.05, -90.0 },
+    ['prop_streetlight_03c'] = { -0.002, 0.000, 5.05, -90.0 },
+    ['prop_streetlight_03d'] = { -0.002, 0.000, 5.05, false },
+    ['prop_streetlight_04'] = { -0.002, -0.003, 5.60, false },
+    ['prop_streetlight_05'] = { -0.000, 0.000, 6.00, -90.0 },
+    ['prop_streetlight_05_b'] = { -0.000, -0.000, 5.85, false },
+    ['prop_streetlight_11b'] = { 0.000, 0.011, 3.30, -180.0 },
+    ['prop_streetlight_11c'] = { 0.000, 0.011, 3.30, false },
+    ['prop_streetlight_14a'] = { -0.003, 0.000, 6.10, false },
+    ['prop_traffic_01a'] = { 0.005, -0.003, 6.35, -180.0 },
+    ['prop_traffic_01b'] = { 0.005, -0.003, 6.35, -180.0 },
+    ['prop_traffic_01d'] = { 0.005, -0.003, 6.35, -180.0 },
+}
+XMAS_MOTIFS = { 'candycane', 'star', 'ornament', 'gift', 'snowman' }
